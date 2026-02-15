@@ -1,0 +1,13 @@
+target/
+
+# Rustfmt / backups
+**/*.rs.bk
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local database file (default)
+todo.db
+
